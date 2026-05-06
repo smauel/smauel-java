@@ -13,7 +13,7 @@
 
     <properties>
         <h2.version>2.4.240</h2.version>
-        <postgres.version>42.7.8</postgres.version>
+        <postgres.version>42.7.11</postgres.version>
         <!-- Auto-Versioning Related -->
         <module.auto.version>${data-bom.auto.version}</module.auto.version>
     </properties>
